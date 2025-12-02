@@ -1,0 +1,46 @@
+RCNBR,RCDESC,RCPER,RRNBR
+0,On Time In Full,,
+1,Item Not  Available,65,
+2,Lack of Substitution,33,
+3,Damaged,2,
+4,RC4: Safety Stock Breach,,
+5,RC5: Huge Order Quantity,,
+6,RC6: Shorter Lead Time,,
+7,RC7: Rush Orders,,
+8,RC8: Item Not  Available,,
+11,Item Not  Available,65,38
+12,Lack of Substitution,33,
+13,Damaged,2,
+14,Item Not Available,59,39
+15,Lack of Substitution,38,
+16,Damaged,3,
+17,Item Not Available,72,40
+18,Lack of Substitution,26,
+19,Damaged,2,
+20,Item Not Available,69,41
+21,Lack of Substitution,30,
+22,Damaged,1,
+23,Item Not Available,67,42
+24,Lack of Substitution,31,
+25,Damaged,2,
+26,Item Not Available,66,43
+27,Lack of Substitution,31,
+28,Damaged,3,
+29,Item Not Available,69,44
+30,Lack of Substitution,30,
+31,Damaged,1,
+32,Item Not Available,67,45
+33,Lack of Substitution,31,
+34,Damaged,2,
+35,Item Not Available,66,46
+36,Lack of Substitution,31,
+37,Damaged,3,
+38,Forecasting Accuracy,78,38
+39,Forecasting Accuracy,79,39
+40,Forecasting Accuracy,80,40
+41,Forecasting Accuracy,81,41
+42,Forecasting Accuracy,82,42
+43,Forecasting Accuracy,83,43
+44,Forecasting Accuracy,84,44
+45,Forecasting Accuracy,85,45
+46,Forecasting Accuracy,86,46
